@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+.claude/settings.local.json
+.DS_Store
+
+# scratch, QA screenshots and Vercel link state (never ship)
+/shots/
+/scratch/
+/.vercel/
+
+/lusionclone/
+
+*.tmp
