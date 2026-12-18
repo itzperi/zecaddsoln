@@ -47,7 +47,7 @@ export const HOME = {
       answer:
         "A Zecadd discovery call is a technical review of the workflow, existing systems and constraints that shape a proposed build. An engineer checks fit before writing a proposal. Buyer teams can bring a deployment boundary, a process that needs an audit trail or a search visibility problem.",
       body: [
-        "Calls work best when the buyer brings the workflow to change, the systems already in place, and any rule that limits where data can live. After the call, Zecadd sends a written scope describing the architecture, the milestones and what would be built first, so pricing discussions rest on a shared description of the work. Buyers who prefer email can write to teamzecadd@gmail.com with the same details. Proposals reference the specific systems and constraints discussed on the call. For example, a team evaluating search work can bring a query from Google and compare it with the captured result in a case study.",
+        "Calls work best when the buyer brings the workflow to change, the systems already in place, and any rule that limits where data can live. After the call, Zecadd sends a written scope describing the architecture, the milestones and what would be built first, so pricing discussions rest on a shared description of the work. Buyers who prefer text can message +91 94444 20367 on WhatsApp with the same details. Proposals reference the specific systems and constraints discussed on the call. For example, a team evaluating search work can bring a query from Google and compare it with the captured result in a case study.",
       ],
     },
   ] as Block[],
@@ -56,7 +56,7 @@ export const HOME = {
 export const ABOUT = {
   title: "About Zecadd: Software, AI & Search Engineering Team",
   description:
-    "Who Zecadd is: the entity behind zecadd.com, its engineering principles, technology stack and GxP experience. Contact teamzecadd@gmail.com or book a call.",
+    "Who Zecadd is: the entity behind zecadd.com, its engineering principles, technology stack and GxP experience. WhatsApp +91 94444 20367 or book a call.",
   h1: "About Zecadd",
   blocks: [
     {
@@ -65,7 +65,7 @@ export const ABOUT = {
       answer:
         "Zecadd is a software engineering firm building custom software, private AI systems, AI voice agents, 21 CFR Part 11 SOP software, and SEO, AEO and GEO programs. Zecadd's flagship site is zecadd.com, and solutions.zecadd.com is Zecadd's technical knowledge hub for buyers comparing services, regulations and markets.",
       body: [
-        "Both sites describe one organisation, and the structured data on each page points to the same entity identifier at zecadd.com. The flagship site carries Zecadd's visual and interactive 3D work, while this hub carries the detailed, text-first answers that engineering, quality and procurement teams need before a call. Zecadd's own product, the Pharma & CRO SOP Lifecycle Platform, sits alongside client engagements in software, AI and search. Zecadd is based in Chennai, Tamil Nadu, and works with clients remotely. Enquiries through the discovery-call booking link, teamzecadd@gmail.com or +91 94444 20367 reach the engineers who would do the work.",
+        "Both sites describe one organisation, and the structured data on each page points to the same entity identifier at zecadd.com. The flagship site carries Zecadd's visual and interactive 3D work, while this hub carries the detailed, text-first answers that engineering, quality and procurement teams need before a call. Zecadd's own product, the Pharma & CRO SOP Lifecycle Platform, sits alongside client engagements in software, AI and search. Zecadd is based in Chennai, Tamil Nadu, and works with clients remotely. Enquiries through the discovery-call booking link or +91 94444 20367 on WhatsApp reach the engineers who would do the work.",
       ],
     },
     {

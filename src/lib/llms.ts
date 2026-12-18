@@ -77,7 +77,7 @@ export function llmsTxt(): string {
     "",
     "## Contact & Technical Discovery",
     "",
-    `- Email: ${SITE.email}`,
+    `- WhatsApp: ${SITE.whatsappUrl.split("?")[0]}`,
     `- Phone: ${SITE.telephone}`,
     `- Based in: ${SITE.baseCity} (remote delivery worldwide)`,
     `- Book a technical discovery call: ${SITE.bookingUrl}`,

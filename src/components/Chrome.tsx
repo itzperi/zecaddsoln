@@ -119,9 +119,9 @@ export function Footer() {
             <a className="wordmark" href="/">Zecadd</a>
             <p>{SITE.entityDescription}</p>
             <p>
-              <a href={`mailto:${SITE.email}`}>{SITE.email}</a> · <a href={SITE.flagship}>zecadd.com ↗</a> ·{" "}
+              <a href={SITE.flagship}>zecadd.com ↗</a> ·{" "}
               <a href={SITE.bookingUrl} target="_blank" rel="noopener noreferrer">Book a discovery call ↗</a> ·{" "}
-              <a href={SITE.whatsappUrl} target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+              <a href={SITE.whatsappUrl} target="_blank" rel="noopener noreferrer">WhatsApp {SITE.telephone} ↗</a>
             </p>
           </div>
           <div>
@@ -177,7 +177,7 @@ export function CtaBand({ heading, text, variant = "end" }: { heading: string; t
         <div>
           <h2 id={`cta-${variant}-h`}>{heading}</h2>
           <p>
-            {text} Prefer email? Write to <a className="mail" href={`mailto:${SITE.email}`}>{SITE.email}</a>.
+            {text} Message us on WhatsApp at {SITE.telephone} or book a call.
           </p>
         </div>
         <div className="btn-row">

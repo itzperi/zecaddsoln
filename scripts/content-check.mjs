@@ -6,7 +6,6 @@ import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 
 const OUT = process.argv[2] ?? "out";
-const EMAIL = "teamzecadd@gmail.com";
 const BOOKING = "https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1N0xiEV8QGsuMMb4FRvdOMtHz2ZCJz9xiIAIS0HUSfikIk6i_QksoqCqUEcDU9K-tudhWvI92r";
 const ENTITY =
   "Zecadd is a software engineering firm building custom software, private AI systems, AI voice agents, 21 CFR Part 11 SOP software, and SEO, AEO and GEO programs.";
@@ -38,7 +37,8 @@ for (const file of pages) {
   if (!html.includes(`rel="canonical"`)) fail(url, "no canonical");
   if (!html.includes("application/ld+json")) fail(url, "no JSON-LD");
   if (/(?<!team)zecadd@gmail\.com/.test(html)) fail(url, "old email zecadd@gmail.com present");
-  if (!html.includes(EMAIL)) fail(url, "contact email missing");
+  if (!html.includes("https://wa.me/919444420367")) fail(url, "WhatsApp contact missing");
+  if (html.includes("mailto:")) fail(url, "mailto link present: leads go to WhatsApp or booking");
   if (!html.includes(BOOKING)) fail(url, "booking CTA missing");
   const badCta = [...html.matchAll(/<a[^>]*href="https:\/\/calendar\.google\.com[^"]*"[^>]*>/g)].filter(
     (m) => !m[0].includes('target="_blank"') || !m[0].includes('rel="noopener noreferrer"'));

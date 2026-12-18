@@ -31,7 +31,7 @@ export const TRUST_PAGES: TrustPageData[] = [
         id: "steps",
         h: "The six steps",
         list: [
-          "Call. A fifteen-minute conversation about the business, the audience and the questions buyers ask. Booked through the calendar link, or started on WhatsApp or by email.",
+          "Call. A fifteen-minute conversation about the business, the audience and the questions buyers ask. Booked through the calendar link, or started on WhatsApp.",
           "Audit. A review of how the site is crawled, indexed, written and measured, plus dated checks of how search results and AI assistants treat the business. Every finding is labelled measured, observed or unknown.",
           "Written scope. A document stating what will be built, what is excluded, who does what and how success will be judged. Pricing is discussed in this document, not on the website.",
           "Work. Fixes and pages are delivered in the agreed order, with a change log that records each edit and its date.",
@@ -118,18 +118,17 @@ export const TRUST_PAGES: TrustPageData[] = [
     slug: "contact",
     path: "/contact/",
     crumb: "Contact",
-    title: "Contact Zecadd: Email, WhatsApp or Book a Call | Zecadd",
+    title: "Contact Zecadd: Message on WhatsApp or Book a Call | Zecadd",
     description:
-      "Contact Zecadd by email, WhatsApp or by booking a 15-minute call. Zecadd works remotely from Chennai, India, and does not send unsolicited messages.",
+      "Contact Zecadd on WhatsApp or by booking a 15-minute call. Zecadd works remotely from Chennai, India, and does not send unsolicited messages.",
     h1: "Contact Zecadd",
     lead:
-      "Zecadd can be reached by email, on WhatsApp or through a booked fifteen-minute call. The team works remotely from Chennai, India, and replies to messages people send first. Zecadd does not send unsolicited WhatsApp messages or bulk email.",
+      "Zecadd can be reached on WhatsApp or through a booked fifteen-minute call. The team works remotely from Chennai, India, and replies to messages people send first. Zecadd does not send unsolicited WhatsApp messages or bulk messages.",
     sections: [
       {
         id: "ways",
-        h: "Three ways to get in touch",
+        h: "Two ways to get in touch",
         list: [
-          `Email: ${SITE.email}`,
           `WhatsApp: ${SITE.telephone}, through the message button on this page. The message opens in WhatsApp, and nothing is sent until the person presses send.`,
           "Calendar: the Book a Discovery Call button opens a booking page for a fifteen-minute call.",
         ],
@@ -162,7 +161,7 @@ export const TRUST_PAGES: TrustPageData[] = [
       "What this website collects and does not collect, how contact messages are used, which third-party services open from its links and how to ask about your data.",
     h1: "Privacy policy for solutions.zecadd.com",
     lead:
-      "This site has no forms, no accounts and no advertising trackers. People who contact Zecadd by email, WhatsApp or the booking page share what they choose to send, and that information is used to reply and to run the conversation that follows, not for unrelated marketing.",
+      "This site has no forms, no accounts and no advertising trackers. People who contact Zecadd on WhatsApp or the booking page share what they choose to send, and that information is used to reply and to run the conversation that follows, not for unrelated marketing.",
     sections: [
       {
         id: "collected",
@@ -178,7 +177,7 @@ export const TRUST_PAGES: TrustPageData[] = [
         id: "contact",
         h: "When you contact Zecadd",
         list: [
-          `Email: messages sent to ${SITE.email} are read by Zecadd and kept so the conversation can continue.`,
+          `WhatsApp: messages sent to ${SITE.telephone} are read by Zecadd and kept so the conversation can continue.`,
           "WhatsApp: the button opens WhatsApp with a pre-written message. Anything sent is handled by WhatsApp under its own terms and by Zecadd as a normal message. Zecadd does not start WhatsApp conversations with people who have not written first.",
           "Booking: the calendar page is a Google service. The name, email and details entered there are processed by Google and received by Zecadd to hold the appointment.",
         ],
@@ -201,7 +200,7 @@ export const TRUST_PAGES: TrustPageData[] = [
         id: "rights",
         h: "Questions and requests",
         paras: [
-          `To ask what Zecadd holds about you, or to ask for it to be corrected or deleted, email ${SITE.email}. Rights over personal data differ by country, and Zecadd will respond within the limits of the law that applies.`,
+          `To ask what Zecadd holds about you, or to ask for it to be corrected or deleted, message ${SITE.telephone} on WhatsApp. Rights over personal data differ by country, and Zecadd will respond within the limits of the law that applies.`,
         ],
       },
     ],
@@ -249,7 +248,7 @@ export const TRUST_PAGES: TrustPageData[] = [
         id: "changes",
         h: "Changes and contact",
         paras: [
-          `Zecadd may update these terms and the pages on this site at any time. Questions about the terms can be sent to ${SITE.email}.`,
+          `Zecadd may update these terms and the pages on this site at any time. Questions about the terms can be sent to ${SITE.telephone} on WhatsApp.`,
         ],
       },
     ],
@@ -335,7 +334,7 @@ export const TRUST_PAGES: TrustPageData[] = [
         h: "What this page does not claim",
         paras: [
           "This page lists names and roles only. It does not list degrees, certifications, past employers, awards or years of experience, because none have been confirmed for publication yet. Credentials will be added here only when each person has confirmed them and they can be checked.",
-          "Zecadd is a remote team based in Chennai, India. Any person who works on a client's account is named in the written scope, and questions about who is responsible for a task can be sent to teamzecadd@gmail.com or asked on WhatsApp.",
+          "Zecadd is a remote team based in Chennai, India. Any person who works on a client's account is named in the written scope, and questions about who is responsible for a task can be asked on WhatsApp at +91 94444 20367.",
         ],
       },
     ],

@@ -104,7 +104,7 @@ export const tamilNadu: ComparisonGuide = {
       "q": "How does Zecadd work with a Tamil Nadu client?",
       "answer": "Zecadd starts with a short call, then audits the business's Google Business Profile, website and AI answers for the questions customers ask. A written scope follows, with the fixes, the reporting rhythm and what success means. Calls can be in Tamil or English, and WhatsApp is available for quick questions.",
       "body": [
-        "Zecadd's team is in Chennai, India, and works remotely, so every district is served through scheduled calls and shared documents, arranged around the client's working hours, with messages answered on WhatsApp or by email between calls. Reports use Search Console, Business Profile insights and dated checks of AI answers, and they say what could not be measured. Pricing is discussed in the scope document after the call, not published on this page. No ranking or citation is promised, because search results and assistant answers change."
+        "Zecadd's team is in Chennai, India, and works remotely, so every district is served through scheduled calls and shared documents, arranged around the client's working hours, with messages answered on WhatsApp during working hours between calls. Reports use Search Console, Business Profile insights and dated checks of AI answers, and they say what could not be measured. Pricing is discussed in the scope document after the call, not published on this page. No ranking or citation is promised, because search results and assistant answers change."
       ]
     }
   ],

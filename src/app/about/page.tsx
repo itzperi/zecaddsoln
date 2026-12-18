@@ -73,7 +73,7 @@ export default function About() {
           <div className="section-head">
             <h2 id="contact-h">Contact Zecadd</h2>
             <p>
-              Email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>, book a call through the button below, or see
+              Message <a href={SITE.whatsappUrl}>{SITE.telephone} on WhatsApp</a>, book a call through the button below, or see
               Zecadd&apos;s visual work at <a href={SITE.flagship}>zecadd.com</a>, including the{" "}
               <a href="https://www.zecadd.com/custom-software-ai/">custom software and AI studio page</a> and the{" "}
               <a href="https://www.zecadd.com/pharma-sop/">pharma SOP platform page</a>.
